@@ -1,0 +1,15 @@
+{
+  "$schema": "vendor/phpbench/phpbench/phpbench.schema.json",
+
+  "runner.bootstrap": "vendor/autoload.php",
+  "runner.path": "benchmarks",
+
+  "report.outputs": {
+    "default": {
+      "generator": "table",
+      "output": "console",
+      "params": ["subject", "revs", "its"],
+      "cols": ["min", "mean", "max", "stdev", "mem_peak"]
+    }
+  }
+}

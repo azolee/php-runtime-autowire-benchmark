@@ -1,0 +1,23 @@
+{
+    "name": "azolee/php-runtime-autowire-benchmark",
+    "description": "Experimental fast autowiring utility for PHP",
+    "type": "library",
+    "require-dev": {
+        "phpbench/phpbench": "^1.4"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+          "Bench\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Andras Zoltan",
+            "email": "azolee@gmail.com"
+        }
+    ],
+    "require": {
+      "php": "^8.2"
+    }
+}
